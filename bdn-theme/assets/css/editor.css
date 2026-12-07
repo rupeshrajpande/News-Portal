@@ -1,0 +1,7 @@
+/* ब्लक एडिटरमा समाचार जस्तै देखिने */
+@import url("https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;600&display=swap");
+body{font-family:"Noto Sans Devanagari","Nirmala UI",system-ui,sans-serif;font-size:19px;line-height:1.9;color:#0C0E13}
+.editor-post-title__input,.wp-block-post-title,h1,h2,h3,h4{font-family:"Anek Devanagari","Noto Sans Devanagari",system-ui,sans-serif;line-height:1.35}
+.editor-post-title__input,.wp-block-post-title{font-weight:800;font-size:42px}
+blockquote,.wp-block-quote{border-left:4px solid #E5352B;padding-left:24px;font-weight:600}
+a{color:#E5352B}
