@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "jump-cut": {
+      "commit": "497f6699fc7f2891ee92e924652ed1692eb40ee6",
+      "computedHash": "d40a7b983f569da73b207be22d3cdfa5861e30688429ded309cf26b8bf540060",
+      "skillPath": "skills/jump-cut/SKILL.md",
+      "source": "lagudafuadtosin/jump-cut",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
